@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام إدارة المدارس - إدارة المعلمين</title>
+    <link rel="stylesheet" href="teachers.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>نظام المدرسة الذكية</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="students.html">الطلاب</a></li>
+                <li><a href="teachers.html">المعلمين</a></li>
+                <li><a href="courses.html">الكورسات</a></li>
+                <li><a href="login.html">تسجيل الدخول</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h2>إدارة المعلمين</h2>
+            <button>إضافة معلم جديد</button>
+        </section>
+
+        <section class="filters">
+            <input type="text" placeholder="بحث عن معلم...">
+            <select>
+                <option>جميع التخصصات</option>
+                <option>اللغة العربية</option>
+                <option>الرياضيات</option>
+                <option>العلوم</option>
+                <option>اللغة الإنجليزية</option>
+            </select>
+            <button>بحث</button>
+        </section>
+
+        <section class="teachers-grid">
+            <div class="teacher-card">
+                <div class="teacher-image">
+                    <img src="#" alt="صورة المعلم">
+                </div>
+                <div class="teacher-info">
+                    <h3>د. محمد السعدي</h3>
+                    <p>ماجستير في اللغة العربية</p>
+                    <p>٨ سنوات خبرة</p>
+                    <div class="subjects">
+                        <span>اللغة العربية</span>
+                        <span>التاريخ</span>
+                    </div>
+                    <div class="actions">
+                        <button>عرض الملف</button>
+                        <button>اتصل</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="teacher-card">
+                <div class="teacher-image">
+                    <img src="#" alt="صورة المعلم">
+                </div>
+                <div class="teacher-info">
+                    <h3>أ. سعاد القحطاني</h3>
+                    <p>بكالوريوس رياضيات</p>
+                    <p>٥ سنوات خبرة</p>
+                    <div class="subjects">
+                        <span>الرياضيات</span>
+                        <span>الإحصاء</span>
+                    </div>
+                    <div class="actions">
+                        <button>عرض الملف</button>
+                        <button>اتصل</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="teacher-card">
+                <div class="teacher-image">
+                    <img src="#" alt="صورة المعلم">
+                </div>
+                <div class="teacher-info">
+                    <h3>أ. فهد الرشيد</h3>
+                    <p>ماجستير في الفيزياء</p>
+                    <p>١٠ سنوات خبرة</p>
+                    <div class="subjects">
+                        <span>الفيزياء</span>
+                        <span>الكيمياء</span>
+                    </div>
+                    <div class="actions">
+                        <button>عرض الملف</button>
+                        <button>اتصل</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pagination">
+            <button>السابق</button>
+            <span>الصفحة 1 من 3</span>
+            <button>التالي</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2023 نظام إدارة المدارس. جميع الحقوق محفوظة.</p>
+        <div class="footer-links">
+            <a href="#">سياسة الخصوصية</a>
+            <a href="#">شروط الاستخدام</a>
+            <a href="#">اتصل بنا</a>
+        </div>
+    </footer>
+</body>
+
+</html>

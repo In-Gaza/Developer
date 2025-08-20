@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام إدارة المدارس - إدارة الكورسات</title>
+    <link rel="stylesheet" href="courses.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>نظام المدرسة الذكية</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="students.html">الطلاب</a></li>
+                <li><a href="teachers.html">المعلمين</a></li>
+                <li><a href="courses.html">الكورسات</a></li>
+                <li><a href="login.html">تسجيل الدخول</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h2>إدارة الكورسات والمواد الدراسية</h2>
+            <button>إضافة كورس جديد</button>
+        </section>
+
+        <section class="filters">
+            <input type="text" placeholder="بحث عن كورس...">
+            <select>
+                <option>جميع الفصول</option>
+                <option>الصف الأول</option>
+                <option>الصف الثاني</option>
+                <option>الصف الثالث</option>
+            </select>
+            <button>بحث</button>
+        </section>
+
+        <section class="courses-tabs">
+            <div class="tab active">جميع الكورسات</div>
+            <div class="tab">الكورسات النشطة</div>
+            <div class="tab">الكورسات المنتهية</div>
+            <div class="tab">الكورسات القادمة</div>
+        </section>
+
+        <section class="courses-list">
+            <div class="course-item">
+                <div class="course-icon">
+                    <span>ع</span>
+                </div>
+                <div class="course-details">
+                    <h3>قواعد اللغة العربية</h3>
+                    <p>د. محمد السعدي</p>
+                    <div class="course-meta">
+                        <span>الصف الأول - ثانوي</span>
+                        <span>٣٠ طالب</span>
+                        <span>١٠ أسابيع</span>
+                    </div>
+                </div>
+                <div class="course-progress">
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 75%"></div>
+                    </div>
+                    <span>٧٥٪ مكتمل</span>
+                </div>
+                <div class="course-actions">
+                    <button>عرض</button>
+                    <button>تعديل</button>
+                </div>
+            </div>
+
+            <div class="course-item">
+                <div class="course-icon">
+                    <span>ر</span>
+                </div>
+                <div class="course-details">
+                    <h3>الرياضيات المتقدمة</h3>
+                    <p>أ. سعاد القحطاني</p>
+                    <div class="course-meta">
+                        <span>الصف الثالث - ثانوي</span>
+                        <span>٢٥ طالب</span>
+                        <span>١٢ أسبوع</span>
+                    </div>
+                </div>
+                <div class="course-progress">
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 40%"></div>
+                    </div>
+                    <span>٤٠٪ مكتمل</span>
+                </div>
+                <div class="course-actions">
+                    <button>عرض</button>
+                    <button>تعديل</button>
+                </div>
+            </div>
+
+            <div class="course-item">
+                <div class="course-icon">
+                    <span>ف</span>
+                </div>
+                <div class="course-details">
+                    <h3>مبادئ الفيزياء</h3>
+                    <p>أ. فهد الرشيد</p>
+                    <div class="course-meta">
+                        <span>الصف الثاني - ثانوي</span>
+                        <span>٢٨ طالب</span>
+                        <span>٨ أسابيع</span>
+                    </div>
+                </div>
+                <div class="course-progress">
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 90%"></div>
+                    </div>
+                    <span>٩٠٪ مكتمل</span>
+                </div>
+                <div class="course-actions">
+                    <button>عرض</button>
+                    <button>تعديل</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="pagination">
+            <button>السابق</button>
+            <span>الصفحة 1 من 4</span>
+            <button>التالي</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2023 نظام إدارة المدارس. جميع الحقوق محفوظة.</p>
+        <div class="footer-links">
+            <a href="#">سياسة الخصوصية</a>
+            <a href="#">شروط الاستخدام</a>
+            <a href="#">اتصل بنا</a>
+        </div>
+    </footer>
+</body>
+
+</html>

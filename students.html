@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام إدارة المدارس - إدارة الطلاب</title>
+    <link rel="stylesheet" href="students.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>نظام المدرسة الذكية</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="students.html">الطلاب</a></li>
+                <li><a href="teachers.html">المعلمين</a></li>
+                <li><a href="courses.html">الكورسات</a></li>
+                <li><a href="login.html">تسجيل الدخول</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h2>إدارة الطلاب</h2>
+            <button>إضافة طالب جديد</button>
+        </section>
+
+        <section class="filters">
+            <input type="text" placeholder="بحث عن طالب...">
+            <select>
+                <option>جميع الصفوف</option>
+                <option>الصف الأول</option>
+                <option>الصف الثاني</option>
+                <option>الصف الثالث</option>
+            </select>
+            <button>بحث</button>
+        </section>
+
+        <section class="students-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>رقم الطالب</th>
+                        <th>الصورة</th>
+                        <th>اسم الطالب</th>
+                        <th>الصف</th>
+                        <th>المعدل</th>
+                        <th>الحضور</th>
+                        <th>الإجراءات</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ST2023001</td>
+                        <td><img src="#" alt="صورة الطالب"></td>
+                        <td>أحمد محمد</td>
+                        <td>الصف الثالث - أ</td>
+                        <td>٩٦٪</td>
+                        <td>٩٨٪</td>
+                        <td>
+                            <button>عرض</button>
+                            <button>تعديل</button>
+                            <button>حذف</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>ST2023002</td>
+                        <td><img src="#" alt="صورة الطالب"></td>
+                        <td>سارة عبدالله</td>
+                        <td>الصف الثاني - ب</td>
+                        <td>٨٩٪</td>
+                        <td>٩٢٪</td>
+                        <td>
+                            <button>عرض</button>
+                            <button>تعديل</button>
+                            <button>حذف</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>ST2023003</td>
+                        <td><img src="#" alt="صورة الطالب"></td>
+                        <td>خالد إبراهيم</td>
+                        <td>الصف الأول - ج</td>
+                        <td>٩١٪</td>
+                        <td>٨٧٪</td>
+                        <td>
+                            <button>عرض</button>
+                            <button>تعديل</button>
+                            <button>حذف</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="pagination">
+            <button>السابق</button>
+            <span>الصفحة 1 من 5</span>
+            <button>التالي</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2023 نظام إدارة المدارس. جميع الحقوق محفوظة.</p>
+        <div class="footer-links">
+            <a href="#">سياسة الخصوصية</a>
+            <a href="#">شروط الاستخدام</a>
+            <a href="#">اتصل بنا</a>
+        </div>
+    </footer>
+</body>
+
+</html>
